@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC-Login_Sort_Checkout</name>
+   <tag></tag>
+   <comment></comment>
+   <origin>WEB_RECORDING_AGENT</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>3644b0cf-515c-440b-b011-67241cfe1385</testCaseGuid>
+</TestCaseEntity>
